@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Portal - Home</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+
+    /* Neon Tech Animated Background */
+    background: 
+        radial-gradient(circle at 20% 10%, rgba(0,234,255,0.15), transparent 40%),
+        radial-gradient(circle at 80% 0%, rgba(255,0,170,0.15), transparent 40%),
+        linear-gradient(135deg, #0b0e14 0%, #0d1117 50%, #111827 100%);
+    background-size: cover;
+    animation: neonGlow 25s infinite alternate;
+}
+
+/* Neon background movement */
+@keyframes neonGlow {
+    0% { background-position: 0% 0%, 100% 0%, 0% 0%; }
+    50% { background-position: 100% 50%, 0% 50%, 50% 100%; }
+    100% { background-position: 0% 100%, 100% 100%, 100% 0%; }
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: rgba(17,17,17,0.85);
+    border-bottom: 2px solid #00eaff;
+    box-shadow: 0 0 20px #00eaff, 0 0 40px #ff00ff inset;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff, 0 0 15px #0ff, 0 0 30px #ff00ff, 0 0 40px #ff00ff;
+}
+
+header p {
+    color: #ff0;
+    text-shadow: 0 0 5px #ff0;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.2rem 0;
+    background: rgba(17,17,17,0.9);
+    box-shadow: 0 0 15px #00fff7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0ff;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #0ff;
+}
+
+nav a:hover {
+    color: #ff0;
+    border-color: #ff0;
+    box-shadow: 0 0 15px #ff0, 0 0 30px #ff0 inset;
+}
+
+/* ===== CONTAINER & CARDS ===== */
+.container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(17,17,17,0.85);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 0 20px #00fff7, 0 0 40px #ff00ff inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px #0ff, 0 0 70px #ff0 inset;
+}
+
+.card h2 {
+    color: #ff0;
+    text-shadow: 0 0 5px #ff0, 0 0 15px #ff0;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    margin-top: 1rem;
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    color: #0ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.btn:hover {
+    background: #0ff;
+    color: #111;
+    box-shadow: 0 0 25px #0ff, 0 0 50px #ff0 inset;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: rgba(17,17,17,0.85);
+    border-top: 2px solid #00eaff;
+    box-shadow: 0 0 25px #ff00ff inset;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MLBB Tech Portal</h1>
+    <p>The Ultimate Mobile MOBA Experience</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="heroes.html">HEROES</a>
+    <a href="esports.html">ESPORTS</a>
+    <a href="patch-notes.html">PATCH NOTES</a>
+</nav>
+
+<div class="container">
+
+    <!-- MAIN WELCOME -->
+    <div class="card">
+        <h2>Welcome, Player 🎮</h2>
+        <p>
+            MLBB continues to dominate the competitive mobile scene.
+            Track heroes, tournaments, and the latest balance updates
+            inside this portal.
+        </p>
+
+        <a class="btn" href="heroes.html">Explore Heroes</a>
+        <a class="btn" href="esports.html">View Esports</a>
+    </div>
+
+    <!-- QUICK STATS -->
+    <div class="card">
+        <h2>Live Community Stats</h2>
+        <p>⚡ Active Players: <strong>110M+</strong></p>
+        <p>🌎 Regions: <strong>Global</strong></p>
+        <p>🏆 Current Major Event: <strong>M-Series</strong></p>
+    </div>
+
+    <!-- SYSTEM STATUS -->
+    <div class="card">
+        <h2>Server Status</h2>
+        <p>🟢 Matchmaking – Online</p>
+        <p>🟢 Ranked Queue – Stable</p>
+        <p>🟢 Store & Events – Operational</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 MLBB Fan Portal</p>
+</footer>
+
+</body>
+</html>
