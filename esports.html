@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Portal - Esports</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+
+    /* Techy Neon Animated Background */
+    background: 
+        radial-gradient(circle at 20% 10%, rgba(0,234,255,0.15), transparent 40%),
+        radial-gradient(circle at 80% 0%, rgba(255,0,170,0.15), transparent 40%),
+        linear-gradient(135deg, #0b0e14 0%, #0d1117 50%, #111827 100%);
+    background-size: cover;
+    animation: neonGlow 25s infinite alternate;
+}
+
+/* Neon background animation */
+@keyframes neonGlow {
+    0% { background-position: 0% 0%, 100% 0%, 0% 0%; }
+    50% { background-position: 100% 50%, 0% 50%, 50% 100%; }
+    100% { background-position: 0% 100%, 100% 100%, 100% 0%; }
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: rgba(17,17,17,0.85);
+    border-bottom: 2px solid #00eaff;
+    box-shadow: 0 0 20px #00eaff, 0 0 40px #ff00ff inset;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff, 0 0 15px #0ff, 0 0 30px #ff00ff, 0 0 40px #ff00ff;
+}
+
+header p {
+    color: #ff0;
+    text-shadow: 0 0 5px #ff0;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.2rem 0;
+    background: rgba(17,17,17,0.9);
+    box-shadow: 0 0 15px #00fff7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0ff;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #0ff;
+}
+
+nav a:hover {
+    color: #ff0;
+    border-color: #ff0;
+    box-shadow: 0 0 15px #ff0, 0 0 30px #ff0 inset;
+}
+
+/* ===== CONTAINER & CARDS ===== */
+.container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(17,17,17,0.85);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 0 20px #00fff7, 0 0 40px #ff00ff inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px #0ff, 0 0 70px #ff0 inset;
+}
+
+.card h2 {
+    color: #ff0;
+    text-shadow: 0 0 5px #ff0, 0 0 15px #ff0;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    margin-top: 1rem;
+    border: 2px solid #0ff;
+    border-radius: 10px;
+    color: #0ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #0ff;
+}
+
+.btn:hover {
+    background: #0ff;
+    color: #111;
+    box-shadow: 0 0 25px #0ff, 0 0 50px #ff0 inset;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: rgba(17,17,17,0.85);
+    border-top: 2px solid #00eaff;
+    box-shadow: 0 0 25px #ff00ff inset;
+    color: #0ff;
+    text-shadow: 0 0 5px #0ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Esports Arena</h1>
+    <p>Professional Competition & Global Championships</p>
+</header>
+
+<nav>
+    <a href="index.html">HOME</a>
+    <a href="heroes.html">HEROES</a>
+    <a href="esports.html">ESPORTS</a>
+    <a href="patch-notes.html">PATCH NOTES</a>
+</nav>
+
+<div class="container">
+
+    <!-- EVENTS -->
+    <div class="card">
+        <h2>🏆 Premier Tournaments</h2>
+        <p><strong>M-Series World Championship</strong> – The ultimate global showdown.</p>
+        <p><strong>MSC (Mid Season Cup)</strong> – International clash of champions.</p>
+        <p><strong>MPL</strong> – Regional leagues producing world-class teams.</p>
+    </div>
+
+    <!-- REGIONS -->
+    <div class="card">
+        <h2>🌎 Competitive Regions</h2>
+        <p>🇵🇭 Philippines</p>
+        <p>🇮🇩 Indonesia</p>
+        <p>🇲🇾 Malaysia</p>
+        <p>🇸🇬 Singapore</p>
+        <p>🇰🇭 Cambodia</p>
+        <p>🌐 Expanding worldwide</p>
+    </div>
+
+    <!-- INFO -->
+    <div class="card">
+        <h2>About Competitive MLBB</h2>
+        <p>
+            Elite organizations, strategic drafting, mechanical mastery,
+            and millions of fans worldwide.
+            MLBB Esports represents one of the fastest-growing
+            professional mobile gaming ecosystems.
+        </p>
+    </div>
+
+    <!-- ACTION -->
+    <div class="card">
+        <h2>Live Broadcast & Results</h2>
+        <p>
+            Follow match schedules, standings, and team rankings
+            through official tournament streams.
+        </p>
+
+        <a class="btn" href="#">Watch Live</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 MLBB Fan Portal</p>
+</footer>
+
+</body>
+</html>
